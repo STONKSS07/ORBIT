@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-wallpaper-pick-and-save"
+description = "Enables the wallpaper_pick_and_save command without any pre-configured scope."
+commands.allow = ["wallpaper_pick_and_save"]
+
+[[permission]]
+identifier = "deny-wallpaper-pick-and-save"
+description = "Denies the wallpaper_pick_and_save command without any pre-configured scope."
+commands.deny = ["wallpaper_pick_and_save"]

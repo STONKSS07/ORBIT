@@ -1,0 +1,18 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "ai-main",
+  "description": "ORBIT native Advanced authentication, provider key management, and bounded AI inference commands for the local main window only",
+  "local": true,
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "allow-ai-auth-status",
+    "allow-ai-auth-unlock",
+    "allow-ai-auth-lock",
+    "allow-ai-provider-status",
+    "allow-ai-provider-set-key",
+    "allow-ai-provider-remove-key",
+    "allow-ai-chat-complete"
+  ]
+}

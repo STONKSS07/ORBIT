@@ -1,0 +1,83 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+src-tauri/target/
+src-tauri/gen/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backups, exports, and binaries
+backups/
+*.backup-phase*
+*.orbitbackup
+*.exe
+*.msi
+*.pdb
+*.b64
+.tmp-*
+
+# Credentials, secrets, and private material
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+secrets/
+credentials/
+
+# Test, QA, and local tooling output
+artifacts/
+dev-only-assets/
+test-results/
+playwright-report/
+playwright/.cache/
+.vite-cache-new/
+.playwright-mcp/
+playwright.qa.config.ts
+
+# Local dev/scratch clutter (excluded from public repo)
+docs/ORBIT-AI/
+ar-*.png
+ur-*.png
+3d-asset-lab.html
+3d-engine-lab.html
+PHASE2_FIX_SUMMARY.md
+PHASE6_TODO.md
+tasks-page
+analyze-leaks.ts
+add-*.mjs
+add_*.cjs
+add_*.ps1
+check_*.cjs
+check_*.ps1
+check_*.mjs
+fix_*.cjs
+translate_*.cjs
+update_*.cjs
+update_*.mjs
+verify_keys.cjs
+write_*.js

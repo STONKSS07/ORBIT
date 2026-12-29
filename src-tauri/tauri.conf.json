@@ -1,0 +1,112 @@
+{
+  "$schema": "https://schemas.tauri.dev/schema.json",
+  "productName": "ORBIT",
+  "mainBinaryName": "ORBIT",
+  "version": "1.0.0",
+  "identifier": "com.orbit.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../dist"
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "ORBIT",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "resources": [],
+    "externalBin": [],
+    "copyright": "© ORBIT",
+    "category": "Productivity",
+    "shortDescription": "ORBIT — Personal Command Center",
+    "longDescription": "ORBIT is a local-first personal command center for tasks, projects, notes, goals and focus.",
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "languages": [
+          "Portuguese",
+          "English"
+        ],
+        "displayLanguageSelector": false,
+        "compression": "lzma"
+      }
+    }
+  },
+  "app": {
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob:; worker-src 'self'; frame-src 'none'; base-uri 'self';",
+      "capabilities": [
+        {
+          "identifier": "default",
+          "description": "Default ORBIT capabilities — minimal window and autostart controls, no filesystem or shell access",
+          "local": true,
+          "windows": [
+            "main"
+          ],
+          "permissions": [
+            "core:default",
+            "core:window:default",
+            "core:webview:default",
+            "core:window:allow-minimize",
+            "core:window:allow-toggle-maximize",
+            "core:window:allow-maximize",
+            "core:window:allow-unmaximize",
+            "core:window:allow-close",
+            "core:window:allow-start-dragging",
+            "core:window:allow-is-maximized",
+            "core:window:allow-set-theme",
+            "core:window:allow-set-background-color",
+            "allow-autostart-is-enabled",
+            "allow-autostart-enable",
+            "allow-autostart-disable",
+            "allow-notification-get-status",
+            "allow-notification-request-permission",
+            "allow-notification-send",
+            "allow-wallpaper-pick-and-save",
+            "allow-wallpaper-save-bytes",
+            "allow-wallpaper-get-meta",
+            "allow-wallpaper-read-bytes",
+            "allow-wallpaper-set-position",
+            "allow-wallpaper-clear"
+          ]
+        },
+        "ai-main"
+      ]
+    },
+    "windows": [
+      {
+        "label": "main",
+        "title": "ORBIT",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 900,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false,
+        "maximizable": true,
+        "minimizable": true,
+        "closable": true,
+        "center": true,
+        "visible": true,
+        "transparent": false,
+        "decorations": false,
+        "shadow": true,
+        "backgroundColor": "#08090c",
+        "alwaysOnTop": false
+      }
+    ]
+  }
+}

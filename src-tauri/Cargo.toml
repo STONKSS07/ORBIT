@@ -1,0 +1,42 @@
+[package]
+name = "orbit"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "ORBIT"
+path = "src/main.rs"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+keyring = "4.2.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+zeroize = "1"
+
+# Use Windows Schannel to reuse the OS TLS stack and certificate store.
+# Keep rustls for other targets, including the planned Android implementation.
+[target.'cfg(windows)'.dependencies]
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "native-tls"] }
+windows = { version = "0.62.2", features = [
+    "Data_Xml_Dom",
+    "Security_Credentials_UI",
+    "UI_Notifications",
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_System_Registry",
+    "Win32_System_WinRT",
+    "Win32_UI_Controls_Dialogs",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[target.'cfg(not(windows))'.dependencies]
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "rustls"] }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[profile.release]
+opt-level = 2

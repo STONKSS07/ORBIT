@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-wallpaper-read-bytes"
+description = "Enables the wallpaper_read_bytes command without any pre-configured scope."
+commands.allow = ["wallpaper_read_bytes"]
+
+[[permission]]
+identifier = "deny-wallpaper-read-bytes"
+description = "Denies the wallpaper_read_bytes command without any pre-configured scope."
+commands.deny = ["wallpaper_read_bytes"]
