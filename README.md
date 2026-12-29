@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.pt-MZ.md">Leia em Português (Moçambique)</a> ·
+  <a href="./README.pt-MZ.md">Leia em Português</a> ·
   <a href="https://github.com/KelvinStonks/ORBIT/releases/latest">Download v1.0.0</a> ·
   <a href="./docs/INSTALLATION.md">Installation</a> ·
   <a href="./docs/FEATURES.md">Features</a> ·
